@@ -347,4 +347,4 @@ The project combines **technical data analysis with business-focused interpretat
 
 ### 🚀 Built with Python • NumPy • Pandas • Matplotlib
 
-                                                         _still going on_
+                                                         MY INSTA CHANNEL - CozyMuze Tech
